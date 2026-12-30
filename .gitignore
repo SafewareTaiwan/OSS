@@ -1,0 +1,8 @@
+*.pt
+*.pth
+*.aiff
+*.mp4
+*.pdf
+__pycache__/
+.DS_Store
+stress_result.json
